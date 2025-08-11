@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Typography Example</title>
+<style>
+  /* Base font size using rem (root em) */
+  html {
+    font-size: 16px; /* Default for desktop */
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 3rem; /* 3 × root font size */
+  }
+
+  p {
+    font-size: 1.125rem; /* 18px equivalent */
+  }
+
+  /* Using vw for big headlines that scale with viewport width */
+  .hero-text {
+    font-size: 5vw;
+  }
+
+  /* Media Queries for Responsive Adjustments */
+  @media (max-width: 1024px) {
+    html {
+      font-size: 15px;
+    }
+    h1 {
+      font-size: 2.5rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    html {
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 2rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    html {
+      font-size: 13px;
+    }
+    h1 {
+      font-size: 1.75rem;
+    }
+    p {
+      font-size: 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+  <h1 class="hero-text">Responsive Typography Demo</h1>
+  <p>
+    This paragraph text uses <code>rem</code> units, so it scales proportionally
+    when the base font size changes in media queries.
+  </p>
+  <p>
+    The hero heading above uses <code>vw</code> units so it grows and shrinks
+    with the viewport width.
+  </p>
+</body>
+</html>
